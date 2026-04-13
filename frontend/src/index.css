@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply antialiased scroll-smooth;
+  }
+  body {
+    @apply min-h-screen bg-void-950 text-zinc-100;
+    background-image:
+      radial-gradient(ellipse 120% 80% at 50% -30%, rgba(139, 92, 246, 0.22), transparent),
+      radial-gradient(ellipse 80% 50% at 100% 50%, rgba(0, 245, 255, 0.06), transparent),
+      radial-gradient(ellipse 60% 40% at 0% 80%, rgba(255, 45, 149, 0.08), transparent);
+    background-attachment: fixed;
+  }
+}
+
+@layer utilities {
+  .bg-grid {
+    background-size: 48px 48px;
+    @apply bg-grid-neon;
+  }
+  .text-gradient-neon {
+    @apply bg-gradient-to-r from-neon-cyan via-neon-purple to-neon-pink bg-clip-text text-transparent;
+  }
+  .card-glass {
+    @apply border border-violet-500/20 bg-void-800/60 backdrop-blur-md;
+  }
+}
